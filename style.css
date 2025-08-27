@@ -1,0 +1,96 @@
+/* general styles */
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #74ABE2, #5563DE);
+}
+
+/* card */
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 350px;
+  text-align: center;
+}
+
+/* title */
+.container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* input + icon wrapper */
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;   /* keeps icon inside border */
+  margin-bottom: 20px;
+  background: #fff;
+}
+
+/* input */
+.input-wrapper input {
+  border: none;
+  outline: none;
+  padding: 12px;
+  flex: 1;
+  font-size: 16px;
+}
+
+.input-wrapper:focus-within {
+  border-color: #5563DE;
+  box-shadow: 0 0 5px rgba(85,99,222,0.3);
+}
+
+/* Toggle Button */
+.toggle-password {
+  background: none;
+  border: none;
+  padding: 0 12px;
+  cursor: pointer;
+  color: #666;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.toggle-password:hover {
+  color: #5563DE;
+}
+
+/* login button */
+.login-btn {
+  background: #5563DE;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-btn:hover {
+  background: #3740a3;
+}
+
+/* mobile */
+@media (max-width: 480px) {
+  .container {
+    max-width: 75%;
+    padding: 20px;
+  }
+
+  .login-btn{
+    width: 70%;
+  }
+}
